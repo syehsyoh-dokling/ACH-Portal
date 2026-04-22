@@ -1,0 +1,13 @@
+/vendor-portal/downloads/accredicore-installer-final.zip
+/vendor-portal/downloads/generated/*
+!/vendor-portal/downloads/generated/.htaccess
+!/vendor-portal/downloads/generated/.gitkeep
+/vendor-portal/storage/*
+!/vendor-portal/storage/.htaccess
+!/vendor-portal/storage/.gitkeep
+*.log
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

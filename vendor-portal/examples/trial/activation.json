@@ -1,0 +1,29 @@
+{
+  "deployment": {
+    "deployment_id": "ACH-TRIAL-0001",
+    "customer_id": "CUST-TRIAL-0001",
+    "customer_name": "Arab Compliance Hub Trial",
+    "product": "Arab Compliance Hub",
+    "version": "0.1.0",
+    "edition": "trial",
+    "mode": "offline",
+    "registration_id": "REG-TRIAL-0001",
+    "activation_request_id": "ACT-TRIAL-0001",
+    "installation_id": "INS-TRIAL-0001",
+    "device_code": "ACH-TRIAL-DEMO-0001",
+    "fingerprint": "sha256:trial-demo-fingerprint-placeholder",
+    "hostname": "ACH-TRIAL-SERVER",
+    "allowed_domain": null,
+    "issued_at": "2026-04-17T00:00:00Z",
+    "expires_at": "2026-05-17T23:59:59Z",
+    "status": "active",
+    "approval_status": "trial",
+    "features": {
+      "policy_management": true,
+      "audit_readiness": true,
+      "accreditation": true,
+      "max_users": 10
+    }
+  },
+  "signature": "TRIAL_SIGNATURE_PLACEHOLDER_REPLACE_WITH_VENDOR_SIGNED_VALUE"
+}

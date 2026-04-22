@@ -1,0 +1,606 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arab Compliance Hub | Healthcare Policy, Compliance & Quality Management</title>
+  <meta name="description" content="Arab Compliance Hub is a healthcare policy, compliance, quality, and accreditation management platform for hospitals and clinics. Request access, download the installer, and activate your deployment.">
+  <link rel="icon" type="image/svg+xml" href="vendor-portal/assets/favicon.svg">
+  <link rel="stylesheet" href="vendor-portal/assets/styles.css?v=fee1430pkg1">
+</head>
+<body>
+  <script>
+    window.portalConfig = {
+      api_base: "vendor-portal/api",
+        activation_portal_url: "https://accredicore.danandad.com/",
+      downloads: {
+        windows: { label: "Windows Installer", url: "vendor-portal/downloads/accredicore-installer-final.zip", ready: true },
+        macos: { label: "macOS Installer", url: "", ready: false },
+        linux: { label: "Linux Installer", url: "", ready: false }
+      },
+      locations: {
+        windows: [
+          { value: "desktop", label: "Desktop", arLabel: "سطح المكتب" },
+          { value: "documents", label: "Documents", arLabel: "المستندات" },
+          { value: "xampp-htdocs", label: "XAMPP htdocs", arLabel: "مجلد XAMPP htdocs" },
+          { value: "custom", label: "Custom path", arLabel: "مسار مخصص" }
+        ],
+        macos: [
+          { value: "desktop", label: "Desktop", arLabel: "سطح المكتب" },
+          { value: "documents", label: "Documents", arLabel: "المستندات" },
+          { value: "applications", label: "Applications or user workspace", arLabel: "التطبيقات أو مساحة العمل" },
+          { value: "custom", label: "Custom path", arLabel: "مسار مخصص" }
+        ],
+        linux: [
+          { value: "home", label: "Home directory", arLabel: "المجلد الرئيسي" },
+          { value: "downloads", label: "Downloads", arLabel: "التنزيلات" },
+          { value: "opt", label: "/opt", arLabel: "/opt" },
+          { value: "custom", label: "Custom path", arLabel: "مسار مخصص" }
+        ]
+      }
+    };
+  </script>
+
+  <div class="page-shell">
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-stage">
+          <div class="hero-topbar" data-reveal="fade-down">
+            <a class="brand hero-brand" href="#top" aria-label="Arab Compliance Hub">
+              <img src="vendor-portal/assets/brand-logo.jpeg" alt="Arab Compliance Hub logo">
+            </a>
+
+            <nav class="site-nav" id="site-nav">
+              <a href="#solutions" data-i18n="nav.solutions">Solutions</a>
+              <a href="#capabilities" data-i18n="nav.features">Features</a>
+              <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+              <a href="#support" data-i18n="nav.support">Support</a>
+              <a href="#activation" data-i18n="nav.activation">Activation</a>
+            </nav>
+
+            <div class="top-strip-actions">
+              <div class="lang-switch" aria-label="Language switch">
+                <button class="lang-button active" type="button" data-lang="en">English</button>
+                <button class="lang-button" type="button" data-lang="ar">العربية</button>
+              </div>
+              <button class="button button-secondary button-small" data-open-login="login-modal" data-i18n="buttons.login">Login</button>
+            </div>
+          </div>
+
+          <div class="hero-grid">
+            <div class="hero-copy" data-reveal="fade-right">
+              <p class="eyebrow" data-i18n="hero.badge">Healthcare Policy, Compliance &amp; Quality Management Platform</p>
+              <h1 data-i18n="hero.title"><span class="hero-line">Healthcare Policy,</span><span class="hero-line">Compliance, and</span><span class="hero-line">Quality Management</span><span class="hero-line">for Hospitals and Clinics</span></h1>
+              <p class="hero-lead" data-i18n="hero.summary1">Arab Compliance Hub centralizes policies, controls, audits, incidents, reporting, and quality workflows in one structured platform built for hospitals, clinics, and healthcare quality teams.</p>
+              <p class="hero-sublead" data-i18n="hero.summary2">Designed to support policy governance, audit readiness, executive visibility, accreditation preparation, and standards-based operational compliance across Arab-region healthcare regulations.</p>
+
+              <div class="hero-metrics">
+                <div class="metric-chip">
+                  <strong>24/7</strong>
+                  <span data-i18n="hero.metric1">policy access</span>
+                </div>
+                <div class="metric-chip">
+                  <strong>3-step</strong>
+                  <span data-i18n="hero.metric2">approval flow</span>
+                </div>
+                <div class="metric-chip">
+                  <strong>Audit</strong>
+                  <span data-i18n="hero.metric3">ready structure</span>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="hero-visual-column" data-reveal="fade-left">
+              <div class="hero-standards-panel hero-standards-feature">
+                <p class="hero-standards-title" data-i18n="hero.standardsTitle">Supports operational alignment with</p>
+                <div class="standards-logos">
+                  <span class="standard-badge badge-cbahi"><span class="standard-mark">✓</span><span class="standard-text">CBAHI</span></span>
+                  <span class="standard-badge badge-jci"><span class="standard-mark">●</span><span class="standard-text">JCI</span></span>
+                  <span class="standard-badge badge-iso"><span class="standard-mark">◎</span><span class="standard-text">ISO 9001</span></span>
+                  <span class="standard-badge badge-iso-alt"><span class="standard-mark">◌</span><span class="standard-text">ISO 27001</span></span>
+                  <span class="standard-badge badge-national"><span class="standard-mark">▥</span><span class="standard-text" data-i18n="hero.nationalStandards">National Healthcare Standards</span></span>
+                </div>
+                <div class="hero-pill-row">
+                  <span class="hero-pill"><span class="pill-icon">✓</span><span data-i18n="hero.pill1">Policy Governance</span></span>
+                  <span class="hero-pill"><span class="pill-icon">⌘</span><span data-i18n="hero.pill2">Audit Readiness</span></span>
+                  <span class="hero-pill"><span class="pill-icon">▥</span><span data-i18n="hero.pill3">Executive Visibility</span></span>
+                </div>
+                <p class="hero-region-note" data-i18n="hero.regionNote">Designed in alignment with national healthcare compliance expectations across Arab countries and accreditation-driven care environments.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions hero-actions-centered hero-actions-stage" data-reveal="fade-up">
+            <button class="button button-primary" data-open-modal="demo-modal" data-i18n="buttons.requestAccess">Request Demo</button>
+            <button class="button button-secondary" data-open-modal="registration-modal" data-i18n="buttons.downloadInstaller">Download Installer</button>
+          </div>
+        </div>
+
+        <a class="scroll-cue hero-scroll-cue" href="#solutions" aria-label="Scroll down">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="showcase-section" id="solutions">
+        <div class="showcase-grid">
+          <div class="solution-list" data-reveal="fade-right">
+            <article class="solution-item">
+              <div class="solution-icon">1</div>
+              <div>
+                <h2 data-i18n="solutions.item1Title">Streamline</h2>
+                <p data-i18n="solutions.item1Text">Intelligent document control and workflow management software automates policy access, review, approval, and attestation.</p>
+              </div>
+            </article>
+            <article class="solution-item">
+              <div class="solution-icon">2</div>
+              <div>
+                <h2 data-i18n="solutions.item2Title">Simplify</h2>
+                <p data-i18n="solutions.item2Text">Intuitive, searchable, bilingual interfaces give teams fast access to policies, standards, tasks, evidence, and dashboards.</p>
+              </div>
+            </article>
+            <article class="solution-item">
+              <div class="solution-icon">3</div>
+              <div>
+                <h2 data-i18n="solutions.item3Title">Regulate</h2>
+                <p data-i18n="solutions.item3Text">Automated tracking, audit trails, controlled versioning, and policy acknowledgment help maintain regulatory readiness.</p>
+              </div>
+            </article>
+
+            <button class="button button-primary wide-button" data-open-modal="registration-modal" data-i18n="buttons.downloadProductSheet">Download Product Sheet</button>
+          </div>
+
+          <div class="showcase-visual" data-reveal="fade-left">
+            <div class="dashboard-frame float-card">
+              <img src="vendor-portal/assets/screen-dashboard.png" alt="Arab Compliance Hub live dashboard">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-split">
+        <div class="feature-split-grid">
+          <div class="image-card tilt-card" data-reveal="zoom-in">
+            <img src="vendor-portal/assets/screen-incidents.png" alt="Arab Compliance Hub incident reporting module">
+          </div>
+
+          <div class="checklist-card" data-reveal="fade-left">
+            <p class="section-kicker" data-i18n="library.kicker">Incident Reporting</p>
+            <h2 data-i18n="library.title">Capture, investigate, and track incidents in one controlled workflow</h2>
+            <ul class="check-list">
+              <li data-i18n="library.item1">Centralized incident capture for quality and safety events</li>
+              <li data-i18n="library.item2">Structured investigation and follow-up workflow</li>
+              <li data-i18n="library.item3">Priority, status, and ownership tracking</li>
+              <li data-i18n="library.item4">Integrated corrective and preventive action visibility</li>
+              <li data-i18n="library.item5">Real-time activity history and audit evidence</li>
+              <li data-i18n="library.item6">Role-based actions for view, edit, investigate, and archive</li>
+              <li data-i18n="library.item7">Faster escalation and operational response</li>
+              <li data-i18n="library.item8">Aligned with broader governance and compliance workflows</li>
+            </ul>
+            <p data-i18n="library.summary">Arab Compliance Hub gives healthcare teams one place to report incidents, investigate root causes, monitor action status, and keep every step visible for audit and quality review.</p>
+            <button class="button button-primary" data-open-modal="registration-modal" data-i18n="buttons.learnMoreLibrary">Explore Incident Workflow</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="matrix-section" id="capabilities">
+        <div class="section-head" data-reveal="fade-up">
+          <p class="section-kicker" data-i18n="capabilities.kicker">Product Features</p>
+          <h2 data-i18n="capabilities.title">Policy manager product features for healthcare governance</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-panel" data-reveal="fade-up">
+            <h3 data-i18n="capabilities.panel1Title">Policy Management</h3>
+            <ul class="check-list compact">
+              <li data-i18n="capabilities.pm1">Approval Process Control</li>
+              <li data-i18n="capabilities.pm2">Attestation</li>
+              <li data-i18n="capabilities.pm3">Audit Trails</li>
+              <li data-i18n="capabilities.pm4">Policy Creation</li>
+              <li data-i18n="capabilities.pm5">Policy Library</li>
+              <li data-i18n="capabilities.pm6">Policy Metadata Management</li>
+              <li data-i18n="capabilities.pm7">Policy Training</li>
+              <li data-i18n="capabilities.pm8">Reporting and Analytics</li>
+              <li data-i18n="capabilities.pm9">Workflow Management</li>
+              <li data-i18n="capabilities.pm10">Version Control</li>
+            </ul>
+          </article>
+
+          <article class="capability-panel" data-reveal="fade-up" data-reveal-delay="80">
+            <h3 data-i18n="capabilities.panel2Title">Create &amp; Import Policies</h3>
+            <ul class="check-list compact">
+              <li data-i18n="capabilities.ci1">Easily create new policies</li>
+              <li data-i18n="capabilities.ci2">Import existing policies</li>
+              <li data-i18n="capabilities.ci3">Dedicated account manager</li>
+              <li data-i18n="capabilities.ci4">One-click policy distribution</li>
+            </ul>
+          </article>
+
+          <article class="capability-panel" data-reveal="fade-up" data-reveal-delay="120">
+            <h3 data-i18n="capabilities.panel3Title">Automatic Versioning</h3>
+            <ul class="check-list compact">
+              <li data-i18n="capabilities.av1">Policy version history</li>
+              <li data-i18n="capabilities.av2">Track each employee policy version</li>
+              <li data-i18n="capabilities.av3">Check who is not up to date with the latest policy release</li>
+            </ul>
+          </article>
+
+          <article class="capability-panel" data-reveal="fade-up" data-reveal-delay="160">
+            <h3 data-i18n="capabilities.panel4Title">Digital Signatures</h3>
+            <ul class="check-list compact">
+              <li data-i18n="capabilities.ds1">Signature notifications</li>
+              <li data-i18n="capabilities.ds2">Signature reporting and exports</li>
+              <li data-i18n="capabilities.ds3">Saved employee signatures for future policies</li>
+              <li data-i18n="capabilities.ds4">Signature version tracking</li>
+            </ul>
+          </article>
+
+          <article class="capability-panel" data-reveal="fade-up" data-reveal-delay="200">
+            <h3 data-i18n="capabilities.panel5Title">Security &amp; Privacy Compliance</h3>
+            <ul class="check-list compact">
+              <li data-i18n="capabilities.sp1">Role-based access and controlled privileges</li>
+              <li data-i18n="capabilities.sp2">Enterprise-grade security and service levels</li>
+              <li data-i18n="capabilities.sp3">Customer-managed deployment options</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="ratings-section" id="pricing">
+        <div class="section-head" data-reveal="fade-up">
+          <p class="section-kicker" data-i18n="ratings.kicker">Reporting Center</p>
+          <h2 data-i18n="ratings.title">Operational and executive reporting built from live compliance data</h2>
+        </div>
+
+        <div class="ratings-layout">
+          <div class="rating-feature-list" data-reveal="fade-right">
+            <div class="feature-search">
+              <h3 data-i18n="ratings.featuresTitle">Reporting Workflows</h3>
+              <div class="search-pill" data-i18n="ratings.searchPlaceholder">Generate, review, print, and export reports</div>
+            </div>
+            <div class="feature-review-grid">
+              <article>
+                <h4 data-i18n="ratings.f1Title">Quick Report Generator</h4>
+                <p data-i18n="ratings.f1Text">Create reports by type, time period, and format from one guided workflow.</p>
+              </article>
+              <article>
+                <h4 data-i18n="ratings.f2Title">Scheduled Reporting Views</h4>
+                <p data-i18n="ratings.f2Text">Track recurring compliance and controls reports in one organized workspace.</p>
+              </article>
+              <article>
+                <h4 data-i18n="ratings.f3Title">Print and Download Actions</h4>
+                <p data-i18n="ratings.f3Text">View, print, and download reports directly from the reporting center.</p>
+              </article>
+              <article>
+                <h4 data-i18n="ratings.f4Title">Department-Level Visibility</h4>
+                <p data-i18n="ratings.f4Text">Support leadership review with consolidated snapshots across standards and departments.</p>
+              </article>
+              <article>
+                <h4 data-i18n="ratings.f5Title">Multiple Output Formats</h4>
+                <p data-i18n="ratings.f5Text">Prepare reports for operational review, presentation, printing, or export workflows.</p>
+              </article>
+              <article>
+                <h4 data-i18n="ratings.f6Title">Live Operational Reporting</h4>
+                <p data-i18n="ratings.f6Text">Keep reporting tied to actual tasks, controls, incidents, and audit-related activities.</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="review-sidebar reporting-preview" data-reveal="fade-left">
+            <div class="dashboard-frame float-card">
+              <img src="vendor-portal/assets/screen-reporting.png" alt="Arab Compliance Hub reporting center">
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="support-section" id="support">
+        <div class="support-layout">
+          <div class="support-copy" data-reveal="fade-right">
+            <p class="section-kicker" data-i18n="support.kicker">Support, customer service and training options</p>
+            <h2 data-i18n="support.title">Designed for guided deployment, onboarding, and operational adoption</h2>
+            <div class="support-grid">
+              <div class="support-column">
+                <h3 data-i18n="support.supportTitle">Support</h3>
+                <ul class="check-list compact">
+                  <li data-i18n="support.s1">Email and help desk</li>
+                  <li data-i18n="support.s2">FAQs and knowledge base</li>
+                  <li data-i18n="support.s3">Documentation</li>
+                  <li data-i18n="support.s4">Phone coordination when arranged</li>
+                </ul>
+              </div>
+              <div class="support-column">
+                <h3 data-i18n="support.trainingTitle">Training</h3>
+                <ul class="check-list compact">
+                  <li data-i18n="support.t1">In person or live online</li>
+                  <li data-i18n="support.t2">Webinars</li>
+                  <li data-i18n="support.t3">Documentation and guided sessions</li>
+                  <li data-i18n="support.t4">Video walkthroughs</li>
+                </ul>
+              </div>
+              <div class="support-column">
+                <h3 data-i18n="support.deploymentTitle">Deployment</h3>
+                <ul class="check-list compact">
+                  <li data-i18n="support.d1">Web-based access</li>
+                  <li data-i18n="support.d2">Online and offline customer environments</li>
+                  <li data-i18n="support.d3">Installer-based or manual DevOps setup</li>
+                  <li data-i18n="support.d4">Customer-managed local infrastructure</li>
+                </ul>
+              </div>
+              <div class="support-column">
+                <h3 data-i18n="support.usersTitle">Typical users</h3>
+                <ul class="check-list compact">
+                  <li data-i18n="support.u1">Hospitals</li>
+                  <li data-i18n="support.u2">Clinics</li>
+                  <li data-i18n="support.u3">Quality departments</li>
+                  <li data-i18n="support.u4">Compliance and accreditation programs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <aside class="review-sidebar" data-reveal="fade-left">
+            <div class="review-card">
+              <span data-i18n="support.reviewLabel">Customer service</span>
+              <strong>4.9</strong>
+              <p data-i18n="support.reviewText">Optimized for implementation coordination, rollout support, and staged activation.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="cta-section" id="activation">
+        <div class="cta-grid">
+          <article class="info-card pulse-card" data-reveal="fade-right">
+            <p class="section-kicker" data-i18n="activation.kicker">Request Activation</p>
+            <h2 data-i18n="activation.title">Submit your installation code after running the installer</h2>
+            <p data-i18n="activation.text">Use this after the installer generates the device or installation code on the customer server or device. The activation workflow links the registration email, deployment mode, and generated code for controlled provisioning.</p>
+            <form id="activation-form" class="stack-form">
+              <div class="form-grid">
+                <label>
+                  <span data-i18n="form.registrationEmail">Registration Email</span>
+                  <input type="email" name="registration_email" data-i18n-placeholder="form.registrationEmailPlaceholder" placeholder="same email used during registration" required>
+                </label>
+                <label>
+                  <span data-i18n="form.institutionName">Institution Name</span>
+                  <input type="text" name="institution_name" data-i18n-placeholder="form.institutionNamePlaceholder" placeholder="Hospital or clinic name" required>
+                </label>
+                <label>
+                  <span data-i18n="form.uniqueCode">Unique App Code</span>
+                  <input type="text" name="installation_code" data-i18n-placeholder="form.uniqueCodePlaceholder" placeholder="e.g. ACH-OFFLINE-72KQ-91PL" required>
+                </label>
+                <label>
+                  <span data-i18n="form.deploymentMode">Deployment Mode</span>
+                  <select name="deployment_mode" id="deployment-mode-select" required>
+                    <option value="" data-i18n="form.selectDeploymentMode">Select deployment mode</option>
+                    <option value="offline" data-i18n="modes.offline">Offline</option>
+                    <option value="online" data-i18n="modes.online">Online</option>
+                    <option value="hybrid" data-i18n="modes.hybrid">Hybrid</option>
+                  </select>
+                </label>
+              </div>
+              <label>
+                <span data-i18n="form.technicalNotes">Technical Notes</span>
+                <textarea name="notes" rows="4" data-i18n-placeholder="form.technicalNotesPlaceholder" placeholder="Optional machine, hostname, or support notes"></textarea>
+              </label>
+              <button type="submit" class="button button-primary" data-i18n="buttons.submitActivation">Submit Activation Request</button>
+              <div class="form-message" id="activation-message" role="status" aria-live="polite"></div>
+              <div class="download-links hidden" id="activation-download-links" aria-live="polite"></div>
+            </form>
+          </article>
+
+          <article class="info-card" data-reveal="fade-left">
+            <p class="section-kicker" data-i18n="deploy.kicker">Deployment Summary</p>
+            <h2 data-i18n="deploy.title">Everything needed for controlled delivery</h2>
+            <ul class="check-list">
+              <li data-i18n="deploy.item1">Registration and deployment preference capture</li>
+              <li data-i18n="deploy.item2">Installer download by operating system</li>
+              <li data-i18n="deploy.item3">Activation request linked to registration email and unique code</li>
+              <li data-i18n="deploy.item4">SMTP-based notification to the vendor team</li>
+              <li data-i18n="deploy.item5">Draft .env and activation.json generation for review</li>
+              <li data-i18n="deploy.item6">Suitable for online, hybrid, and local server delivery models</li>
+            </ul>
+            <div class="hero-actions compact">
+              <button class="button button-secondary" data-open-modal="registration-modal" data-i18n="buttons.downloadInstaller">Download Installer</button>
+              <button class="button button-primary" data-open-modal="demo-modal" data-i18n="buttons.requestAccess">Request Access</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-reveal="fade-up">
+      <div class="footer-brand">
+        <img src="vendor-portal/assets/brand-logo.jpeg" alt="Arab Compliance Hub logo">
+        <p data-i18n="footer.text">Arab Compliance Hub helps healthcare organizations improve policy governance, compliance visibility, audit readiness, and quality operations through one structured platform.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#solutions" data-i18n="nav.solutions">Solutions</a>
+        <a href="#capabilities" data-i18n="nav.features">Features</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#support" data-i18n="nav.support">Support</a>
+        <a href="#activation" data-i18n="nav.activation">Activation</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal hidden" id="registration-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="registration-modal"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="registration-title">
+      <button class="modal-close" type="button" data-close-modal="registration-modal" aria-label="Close dialog">&times;</button>
+
+      <div class="modal-step" id="registration-step">
+        <h2 id="registration-title" data-i18n="modal.registerTitle">Register Before Download</h2>
+        <p class="modal-text" data-i18n="modal.registerText">Fill out this form first. After successful submission, the portal will continue to operating system and install location selection.</p>
+        <form id="registration-form" class="stack-form">
+          <div class="form-grid">
+            <label>
+              <span data-i18n="form.email">Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span data-i18n="form.country">Country</span>
+              <select name="country" id="registration-country" required>
+                <option value="Saudi Arabia" data-code="+966" selected data-i18n="countries.ksa">Saudi Arabia (KSA)</option>
+                <option value="United Arab Emirates" data-code="+971" data-i18n="countries.uae">United Arab Emirates</option>
+                <option value="Qatar" data-code="+974" data-i18n="countries.qatar">Qatar</option>
+                <option value="Kuwait" data-code="+965" data-i18n="countries.kuwait">Kuwait</option>
+                <option value="Bahrain" data-code="+973" data-i18n="countries.bahrain">Bahrain</option>
+                <option value="Oman" data-code="+968" data-i18n="countries.oman">Oman</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="form.institutionName">Institution Name</span>
+              <input type="text" name="institution_name" required>
+            </label>
+            <label>
+              <span data-i18n="form.picName">PIC Name</span>
+              <input type="text" name="pic_name" required>
+            </label>
+            <label>
+              <span data-i18n="form.whatsapp">WhatsApp Number</span>
+              <input type="tel" name="whatsapp_number" id="registration-whatsapp" value="+966 " required>
+            </label>
+            <label>
+              <span data-i18n="form.deploymentType">Deployment Type</span>
+              <select name="deployment_type" id="deployment-type-select" required>
+                <option value="" data-i18n="form.selectDeploymentType">Select deployment type</option>
+                <option value="local-offline" data-i18n="deployment.localOffline">Local Server - Offline</option>
+                <option value="local-online" data-i18n="deployment.localOnline">Local Server - Online</option>
+                <option value="hybrid" data-i18n="modes.hybrid">Hybrid</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="form.city">City / Region</span>
+              <input type="text" name="city" required>
+            </label>
+          </div>
+          <label>
+            <span data-i18n="form.technicalNotes">Technical Notes</span>
+            <textarea name="technical_notes" rows="4" data-i18n-placeholder="form.technicalNotesRegisterPlaceholder" placeholder="Optional hosting, server, or rollout notes"></textarea>
+          </label>
+          <button type="submit" class="button button-primary" data-i18n="buttons.submitRegistration">Submit Registration</button>
+          <div class="form-message" id="registration-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="modal-step hidden" id="download-step">
+        <h2 data-i18n="modal.downloadTitle">Choose Operating System and Deployment Reference</h2>
+        <p class="modal-text" data-i18n="modal.downloadText">Select the operating system and the intended deployment reference. The installer is downloaded as a ZIP file. After download completes, move it to the folder you want, then extract it before use.</p>
+        <form id="download-form" class="stack-form">
+          <input type="hidden" name="registration_id" id="download-registration-id">
+          <input type="hidden" name="email" id="download-email">
+          <div class="form-grid">
+            <label>
+              <span data-i18n="form.operatingSystem">Operating System</span>
+              <select name="operating_system" id="operating-system" required>
+                <option value="" data-i18n="form.selectOperatingSystem">Select operating system</option>
+                <option value="windows" data-i18n="os.windows">Windows</option>
+                <option value="macos" data-i18n="os.macos">macOS</option>
+                <option value="linux" data-i18n="os.linux">Linux</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="form.preferredLocation">Preferred Target Folder</span>
+              <select name="preferred_location" id="preferred-location" required>
+                <option value="" data-i18n="form.chooseLocation">Choose location</option>
+              </select>
+            </label>
+          </div>
+          <div class="download-note" id="download-note"></div>
+          <div class="button-row">
+            <button type="submit" class="button button-primary" data-i18n="buttons.continueDownload">Continue to Download</button>
+            <a class="button button-secondary" href="vendor-portal/downloads/manual-installer-guide.html" target="_blank" rel="noopener" data-i18n="buttons.downloadManualInstaller">Download Manual Installer</a>
+            <button type="button" class="button button-secondary" id="back-to-registration" data-i18n="buttons.back">Back</button>
+          </div>
+          <div class="form-message" id="download-message" role="status" aria-live="polite"></div>
+          <div class="download-links hidden" id="download-links" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="demo-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="demo-modal"></div>
+    <div class="modal-dialog demo-dialog" role="dialog" aria-modal="true" aria-labelledby="demo-title">
+      <button class="modal-close" type="button" data-close-modal="demo-modal" aria-label="Close dialog">&times;</button>
+      <div class="demo-panel">
+        <h2 id="demo-title" data-i18n="demo.title">Schedule a Demo</h2>
+        <p data-i18n="demo.subtitle">Explore how our software can integrate with your process for an effective, secure solution.</p>
+        <form id="demo-form" class="stack-form demo-form">
+          <div class="form-grid">
+            <label>
+              <span data-i18n="demo.firstName">First name*</span>
+              <input type="text" name="first_name" required>
+            </label>
+            <label>
+              <span data-i18n="demo.lastName">Last name*</span>
+              <input type="text" name="last_name" required>
+            </label>
+            <label>
+              <span data-i18n="demo.businessEmail">Business email*</span>
+              <input type="email" name="business_email" required>
+            </label>
+            <label>
+              <span data-i18n="demo.phone">Phone number*</span>
+              <input type="tel" name="phone_number" required>
+            </label>
+            <label>
+              <span data-i18n="demo.companyName">Company name*</span>
+              <input type="text" name="company_name" required>
+            </label>
+            <label>
+              <span data-i18n="demo.jobTitle">Job title*</span>
+              <input type="text" name="job_title" required>
+            </label>
+            <label>
+              <span data-i18n="demo.companyState">Company state*</span>
+              <input type="text" name="company_state" required>
+            </label>
+            <label>
+              <span data-i18n="demo.demoDateTime">Date/time demo to schedule*</span>
+              <input type="datetime-local" name="demo_datetime" required>
+            </label>
+          </div>
+          <label>
+            <span data-i18n="demo.comments">Comments / Additional Requests</span>
+            <textarea name="comments" rows="4"></textarea>
+          </label>
+          <button type="submit" class="button demo-submit" data-i18n="demo.submit">Schedule Demo</button>
+          <div class="form-message" id="demo-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="login-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="login-modal"></div>
+    <div class="modal-dialog login-dialog" role="dialog" aria-modal="true" aria-labelledby="login-title">
+      <button class="modal-close" type="button" data-close-modal="login-modal" aria-label="Close dialog">&times;</button>
+      <div class="modal-step">
+        <h2 id="login-title" data-i18n="login.title">Portal Login</h2>
+        <p class="modal-text" data-i18n="login.text">Use your registered account to sign in to the vendor portal.</p>
+        <form id="login-form" class="stack-form">
+          <div class="form-grid single-column">
+            <label>
+              <span data-i18n="login.email">Email</span>
+              <input type="email" name="login_email" data-i18n-placeholder="login.emailPlaceholder" placeholder="your registered email" required>
+            </label>
+            <label>
+              <span data-i18n="login.password">Password</span>
+              <input type="password" name="login_password" data-i18n-placeholder="login.passwordPlaceholder" placeholder="Enter your password" required>
+            </label>
+          </div>
+          <div class="button-row">
+            <button type="submit" class="button button-primary" data-i18n="login.submit">Sign In</button>
+            <button type="button" class="button button-secondary" data-close-modal="login-modal" data-i18n="buttons.back">Back</button>
+          </div>
+          <div class="form-message" id="login-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor-portal/assets/app.js?v=fee1430pkg1"></script>
+</body>
+</html>

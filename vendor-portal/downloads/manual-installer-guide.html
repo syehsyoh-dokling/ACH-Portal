@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual Installer Guide | Arab Compliance Hub</title>
+  <style>
+    :root {
+      --bg: #f4f8fc;
+      --card: #ffffff;
+      --text: #173756;
+      --blue: #1667b7;
+      --red: #c53939;
+      --line: rgba(23, 55, 86, 0.12);
+      --shadow: 0 18px 50px rgba(16, 61, 110, 0.10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+      color: var(--text);
+    }
+    .wrap { width: min(1120px, calc(100% - 28px)); margin: 0 auto; padding: 28px 0 60px; }
+    .top-actions { display: flex; justify-content: flex-end; margin-bottom: 14px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px;
+      border-radius: 999px; text-decoration: none; font-weight: 800; color: #fff;
+      background: linear-gradient(135deg, #1667b7 0%, #229dd8 100%);
+      box-shadow: 0 14px 30px rgba(22, 103, 183, .18);
+    }
+    .hero {
+      background: linear-gradient(145deg, #0f62ad 0%, #1a6fbe 100%);
+      border-radius: 28px; color: #fff; padding: 28px; box-shadow: var(--shadow); margin-bottom: 22px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 2.6vw, 2.8rem); }
+    .hero p { margin: 0; max-width: 900px; line-height: 1.7; color: rgba(255,255,255,.92); }
+    .alert {
+      margin-top: 18px; background: rgba(255,255,255,.14); border-left: 5px solid #ffd5d5;
+      padding: 14px 16px; border-radius: 16px; font-weight: 800;
+    }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 24px; box-shadow: var(--shadow); }
+    .card[dir="rtl"] { text-align: right; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+    h2 { margin: 0 0 14px; font-size: 1.45rem; }
+    h3 { margin: 18px 0 10px; font-size: 1rem; color: var(--blue); }
+    ol, ul { margin: 0; padding-left: 20px; line-height: 1.8; }
+    [dir="rtl"] ol, [dir="rtl"] ul { padding-left: 0; padding-right: 20px; }
+    .note {
+      margin-top: 16px; padding: 14px 16px; background: rgba(197, 57, 57, 0.08);
+      border: 1px solid rgba(197, 57, 57, 0.16); border-radius: 16px; color: var(--red);
+      font-weight: 800; line-height: 1.7;
+    }
+    .tip { margin-top: 16px; padding: 14px 16px; background: rgba(29, 201, 163, 0.10); border-radius: 16px; line-height: 1.7; }
+    code { background: rgba(23,55,86,.08); padding: 2px 6px; border-radius: 6px; }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .top-actions { justify-content: stretch; }
+      .button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top-actions">
+      <a class="button" href="../../index.html">Back to Homepage</a>
+    </div>
+
+    <section class="hero">
+      <h1>Manual Installer Guide</h1>
+      <p>This guide explains how to download, extract, and run the Arab Compliance Hub installer package.</p>
+      <div class="alert">Important: The installer is downloaded as a ZIP file. You must extract it first before running the installer.</div>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <h2>English Guide</h2>
+
+        <h3>Step 1. Check the downloaded ZIP file</h3>
+        <ol>
+          <li>Open your browser download list or open the <strong>Downloads</strong> folder.</li>
+          <li>Find <strong>accredicore-installer-final.zip</strong>.</li>
+          <li>Move the ZIP file first if you want it stored on Desktop, Documents, XAMPP, or another project folder.</li>
+        </ol>
+
+        <h3>Step 2. Extract the ZIP file</h3>
+        <ol>
+          <li>Right-click the ZIP file.</li>
+          <li>Select <strong>Extract All</strong>, <strong>Extract Here</strong>, or the equivalent option.</li>
+          <li>After extraction, open the folder named <strong>Arab-Compaliance-Hub-Installer</strong>.</li>
+        </ol>
+
+        <h3>Step 3. Run the correct launcher</h3>
+        <ol>
+          <li>Windows: double-click <strong>Start-Installer-for-windows.bat</strong>.</li>
+          <li>Linux: run <code>chmod +x ./Start-Installer-for-linux.sh</code>, then <code>./Start-Installer-for-linux.sh</code>.</li>
+          <li>macOS: run <code>chmod +x ./Start-Installer-for-macos.command</code>, then <code>./Start-Installer-for-macos.command</code>.</li>
+          <li>If the launcher asks to download missing dependencies, read the warning and choose whether to continue.</li>
+          <li>After the installer completes, write down the success confirmation code.</li>
+          <li>Return to the vendor portal and submit the code in the activation request form.</li>
+        </ol>
+
+        <h3>Step 4. Browser fallback</h3>
+        <ol>
+          <li>If the native launcher cannot run, open <strong>index.html</strong>.</li>
+          <li>If double-click does not work, right-click <strong>index.html</strong>, choose <strong>Open with</strong>, then select Chrome, Edge, or Firefox.</li>
+        </ol>
+
+        <div class="note">A normal browser cannot run native checks. For the full workflow, use the operating-system launcher from the extracted folder.</div>
+        <div class="tip">Recommended order: download ZIP, move it if needed, extract it, open <strong>Arab-Compaliance-Hub-Installer</strong>, run the OS launcher, then request activation after receiving the confirmation code.</div>
+      </article>
+
+      <article class="card" dir="rtl">
+        <h2>الدليل العربي</h2>
+
+        <h3>الخطوة 1. التحقق من ملف ZIP الذي تم تنزيله</h3>
+        <ol>
+          <li>افتح قائمة التنزيلات في المتصفح أو افتح مجلد <strong>Downloads</strong>.</li>
+          <li>ابحث عن الملف <strong>accredicore-installer-final.zip</strong>.</li>
+          <li>إذا كنت تريد حفظه في مكان آخر، انقل ملف ZIP أولًا إلى سطح المكتب أو المستندات أو XAMPP أو مجلد المشروع المطلوب.</li>
+        </ol>
+
+        <h3>الخطوة 2. فك ضغط ملف ZIP</h3>
+        <ol>
+          <li>انقر بزر الفأرة الأيمن على ملف ZIP.</li>
+          <li>اختر <strong>Extract All</strong> أو <strong>Extract Here</strong> أو الخيار المشابه في جهازك.</li>
+          <li>بعد اكتمال فك الضغط، افتح المجلد باسم <strong>Arab-Compaliance-Hub-Installer</strong>.</li>
+        </ol>
+
+        <h3>الخطوة 3. تشغيل المشغل المناسب</h3>
+        <ol>
+          <li>Windows: انقر مرتين على <strong>Start-Installer-for-windows.bat</strong>.</li>
+          <li>Linux: شغّل <code>chmod +x ./Start-Installer-for-linux.sh</code> ثم <code>./Start-Installer-for-linux.sh</code>.</li>
+          <li>macOS: شغّل <code>chmod +x ./Start-Installer-for-macos.command</code> ثم <code>./Start-Installer-for-macos.command</code>.</li>
+          <li>إذا طلب المشغل تنزيل متطلبات ناقصة، اقرأ التحذير واختر ما إذا كنت تريد المتابعة.</li>
+          <li>بعد اكتمال التثبيت، اكتب رمز تأكيد النجاح.</li>
+          <li>ارجع إلى بوابة المورد وأرسل الرمز في نموذج طلب التفعيل.</li>
+        </ol>
+
+        <h3>الخطوة 4. خيار المتصفح الاحتياطي</h3>
+        <ol>
+          <li>إذا لم يعمل المشغل الأصلي، افتح <strong>index.html</strong>.</li>
+          <li>إذا لم يفتح بالنقر المزدوج، انقر بزر الفأرة الأيمن على <strong>index.html</strong> ثم اختر <strong>Open with</strong> وحدد Chrome أو Edge أو Firefox.</li>
+        </ol>
+
+        <div class="note">المتصفح العادي لا يستطيع تشغيل الفحوصات الأصلية. للحصول على سير العمل الكامل، استخدم مشغل نظام التشغيل من المجلد بعد فك الضغط.</div>
+        <div class="tip">الترتيب الموصى به: تنزيل ملف ZIP، نقله إذا لزم الأمر، فك الضغط، فتح مجلد <strong>Arab-Compaliance-Hub-Installer</strong>، تشغيل مشغل نظام التشغيل، ثم طلب التفعيل بعد الحصول على رمز التأكيد.</div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
